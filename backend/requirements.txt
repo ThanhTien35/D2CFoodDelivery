@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+sqlalchemy>=2.0,<3
+pydantic>=2.0,<3
+# HTTP client used for AhaMove API integration (runtime) and FastAPI/MockTransport tests
+httpx>=0.27,<1
+firebase-admin>=7.0,<8
+pytest>=8,<10
+tzdata

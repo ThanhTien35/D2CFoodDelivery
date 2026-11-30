@@ -1,0 +1,83 @@
+# Android Studio and Gradle
+*.iml
+.gradle/
+.idea/
+local.properties
+.DS_Store
+Thumbs.db
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android build outputs
+*.apk
+*.aab
+
+# Android signing keys
+*.jks
+*.keystore
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+Firebase/
+google-services.json
+*firebase-adminsdk*.json
+*service-account*.json
+*service_account*.json
+
+# Secrets and private keys
+secrets/
+credentials/
+credentials.json
+serviceAccountKey.json
+*.pem
+*.key
+*.p12
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Legacy and temporary files
+android/
+scratch/
+dump_*.xml
+*.log
+*.tmp
+
+# Local evidence and verification
+Evidence/
+
+# Handover packages
+Teammate_Handover*/
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# Demo videos
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
